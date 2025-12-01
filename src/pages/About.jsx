@@ -62,7 +62,7 @@ const About = () => {
                         </div>
                         <button className={`${isCVMinimize ? 'hidden' : ''} py-2`} >
                             <FaFileArchive className='size-20 my-0 mx-auto'/>
-                            <p className='font-extralight text-[13px]'><a href=".\src\images&files\ngassa_landry_cv.pdf" download='NGASSA_LANDRY_CV.pdf'>Download my CV</a></p>
+                            <p className='font-extralight text-[13px]'><a href=".\src\assets\ngassa_landry_cv.pdf" download='NGASSA_LANDRY_CV.pdf'>Download my CV</a></p>
                         </button>
                     </div>
                 </section>

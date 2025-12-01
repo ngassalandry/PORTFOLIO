@@ -28,7 +28,7 @@ const Footer =({bgdot})=>{
                     <a href=""><FaLinkedin /></a>
                     <a href=""><FaXTwitter /></a>
                 </div>
-                <a href='/contact' className='h-[16px] flex items-center gap-2 border-white border-1 px-1 cursor-pointer hover:bg-[#7d7d7d5d] hover:border-none'>
+                <a href='/contact' className='h-[16px] flex items-center gap-2 border-white border-1 px-1 cursor-pointer hover:bg-[#7d7d7d5d] hover:border-[#7d7d7d5d] hover:rounded-[3px]'>
                     let's work together
                     <FaArrowRight />
                 </a>

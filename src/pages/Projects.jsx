@@ -16,21 +16,21 @@ const Projects = () => {
                 <h1 className="text-center my-10">Projects</h1>
                 <section id="projects" className="projects-container">
                     <Project
-                        project_img="src\images&files\logo_dschang.jpg"
+                        project_img="src\assets\img_proj01.jpeg"
                         project_title="Extension WordPress GuideTV"
                         project_year="2022"
                         project_description="Il était question ici de développer et d'intégrer une extension WordPress permettant de gérer un guide TV pour le site web de la CRTV. L'extension devait permettre aux administrateurs du site de saisir, modifier et afficher les programmes télévisés de manière conviviale."
                         project_skills={['HTML', 'CSS', 'PHP', 'WordPress', 'MySQL']}
                     />
                     <Project
-                        project_img="src\images&files\logo_dschang.jpg"
+                        project_img="src\assets\img_proj02.jpeg"
                         project_title="Système de Management de pressing moderne"
                         project_year="2024"
                         project_description="Il était question ici de concevoir une application windows de gestion pour un pressing moderne. L'application devait permettre de gérer les clients, les commandes, les paiements et les stocks de manière efficace et intuitive."
                         project_skills={['JAVA', 'JavaFX', 'MySQL']}
                     />
                     <Project
-                        project_img="src\images&files\logo_dschang.jpg"
+                        project_img="src\assets\img_proj03.jpeg"
                         project_title="Plateforme Web de Recherche d'emploi"
                         project_year="2025"
                         project_description="Il était question ici de développer une plateforme web de recherche d'emploi qui connecte les chercheurs d'emploi avec les employeurs. La plateforme devait offrir des fonctionnalités telles que la création de profils, la recherche d'offres d'emploi, la candidature spontanée en ligne et la gestion des candidatures. 

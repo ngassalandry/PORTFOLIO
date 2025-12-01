@@ -4,8 +4,6 @@
     --color-home: #91ff87;
     --color-about: #4c82ed;
     --color-projects: #e04f62;
-    --color-skills: #e0b74f;
-    --color-contact: #855fed;
     --window-border: #7d7d7d;
 }
 
@@ -114,35 +112,4 @@ body{
         @apply flex flex-wrap w-full gap-2 h-fit
     }
 
-    .skills-container{
-        @apply h-[calc(100vh-40px)] h-fit justify-center items-center grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7 gap-4 px-4
-    }
-
-    .skill-item{
-        @apply backdrop-blur-md flex flex-col rounded-md border-white/20 border-1 p-4 w-[150px] gap-2 items-center
-    } 
-
-    .skill-img-part{
-        @apply size-1/2
-    } 
-
-    .skill-description-part{
-        @apply flex flex-col gap-y-2 w-full
-    }
-    
-    .skill-title{
-        @apply font-bold text-center text-xl
-    }
-
-    .skill-level{
-        @apply px-5 pt-2 flex justify-center gap-1.5
-    }
-
-    .skill-point{
-        @apply size-1 rounded-lg bg-(--color-skills)
-    }
-
-    .skill-blank-point{
-        @apply size-1 rounded-lg bg-[#7d7d7d33]
-    }
 }
