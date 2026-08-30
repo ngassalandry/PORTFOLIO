@@ -4,6 +4,7 @@
     --color-home: #91ff87;
     --color-about: #4c82ed;
     --color-projects: #e04f62;
+    --color-certifs: #e9db18;
     --window-border: #7d7d7d;
 }
 
@@ -39,6 +40,69 @@ body{
 ::-webkit-scrollbar-track{
     background-color: rgba(114, 140, 146, 0.082);
     border-radius: 0 10px 10px 0;
+}
+
+/*Animation Projects*/
+
+@keyframes img-slide {
+    0% {
+        transform: translateY(0px);
+        opacity: 0.2;
+    }
+    25% {
+        transform: translateY(-10px);
+        opacity: 06;
+    }
+    50% {
+        transform: translateY(-15px);
+        opacity: 1;
+    }
+    75% {
+        transform: translateY(-20px);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-20px);
+        opacity: 1;
+    }
+
+}
+
+/*.project-img {
+    transition: opacity 0.5s ease-in-out 0.3s;
+}
+
+.project-img:hover {
+    opacity: 0.8;
+}*/
+
+.project-img-part:hover .grow-btn {
+    animation: img-slide 0.5s ease-in-out 0.2s 1 alternate both;
+    transition: opacity 0.5s ease-in-out;
+    cursor: pointer;
+}
+
+.let{
+    transition: background-color 0.5s ease-in-out 0.3s; 
+    animation: let-flash 1s ease-in-out 0s infinite alternate both;
+}
+
+@keyframes let-flash {
+    0% {
+        opacity: 0.2;
+    }
+    25% {
+        opacity: 0.6;
+    }
+    50% {
+        opacity: 1;
+    }
+    75% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 1;
+    }
 }
 
 
@@ -88,10 +152,6 @@ body{
         @apply flex rounded-md border-white/20 border-1 h-fit p-4 gap-4 items-center backdrop-blur-[3px]
     } 
 
-    .project-img-part{
-        @apply size-1/3
-    } 
-
     .project-description-part{
         @apply flex flex-col gap-y-4 w-full
     }
@@ -105,7 +165,7 @@ body{
     }
 
     .project-description{
-        @apply text-[12px] text-[#ccc] font-extralight rounded-md border-white/20 border-1 p-2 overflow-y-scroll max-h-2/4 h-20
+        @apply text-[12px] text-[#ccc] font-extralight rounded-md border-white/20 border-1 p-1 overflow-y-scroll max-h-2/4 h-20
     }
 
     .project-skills{

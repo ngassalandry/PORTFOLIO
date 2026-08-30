@@ -16,6 +16,9 @@ const Navigation =()=>{
                 <li>
                     <NavLink to="/projects"><AiOutlineFundProjectionScreen className='hover:text-(--color-projects) hover:blur-[0.5px]' /></NavLink>
                 </li>
+                <li>
+                    <NavLink to="/certifs"><AiOutlineFundProjectionScreen className='hover:text-(--color-certifs) hover:blur-[0.5px]' /></NavLink>
+                </li>
             </ul>
         </nav>
     );

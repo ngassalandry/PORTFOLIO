@@ -24,11 +24,11 @@ const Footer =({bgdot})=>{
             </p>
             <div className='flex items-center gap-3'>
                 <div className="flex items-center gap-1">
-                    <a href=""><FaGithub /></a>
-                    <a href=""><FaLinkedin /></a>
-                    <a href=""><FaXTwitter /></a>
+                    <a href="https://github.com/ngassa-landry"><FaGithub /></a>
+                    <a href="https://www.linkedin.com/in/landry-ngassa/"><FaLinkedin /></a>
+                    <a href="https://x.com/NGASSA_LANDRY"><FaXTwitter /></a>
                 </div>
-                <a href='/contact' className='h-[16px] flex items-center gap-2 border-white border-1 px-1 cursor-pointer hover:bg-[#7d7d7d5d] hover:border-[#7d7d7d5d] hover:rounded-[3px]'>
+                <a href="https://www.linkedin.com/in/landry-ngassa/" className='let h-[16px] flex items-center gap-2 px-1 border-1 border-[#7d7d7d3e] rounded-[3px] cursor-pointer hover:bg-[#7d7d7d5d] hover:border-[#7d7d7d5d] hover:rounded-[3px]'>
                     let's work together
                     <FaArrowRight />
                 </a>

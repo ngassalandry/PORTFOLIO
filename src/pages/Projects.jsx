@@ -19,22 +19,21 @@ const Projects = () => {
                         project_img="src\assets\img_proj01.jpeg"
                         project_title="Extension WordPress GuideTV"
                         project_year="2022"
-                        project_description="Il était question ici de développer et d'intégrer une extension WordPress permettant de gérer un guide TV pour le site web de la CRTV. L'extension devait permettre aux administrateurs du site de saisir, modifier et afficher les programmes télévisés de manière conviviale."
+                        project_description="Développement et intégration d'une extension WordPress pour gérer un guide TV sur le site web de la CRTV. Cette extension permet aux administrateurs de saisir, modifier et afficher les programmes télévisés de manière intuitive et conviviale."
                         project_skills={['HTML', 'CSS', 'PHP', 'WordPress', 'MySQL']}
                     />
                     <Project
                         project_img="src\assets\img_proj02.jpeg"
-                        project_title="Système de Management de pressing moderne"
+                        project_title="Système de Management de pressing"
                         project_year="2024"
-                        project_description="Il était question ici de concevoir une application windows de gestion pour un pressing moderne. L'application devait permettre de gérer les clients, les commandes, les paiements et les stocks de manière efficace et intuitive."
+                        project_description="Conception d'une application Windows moderne pour la gestion d'un pressing. L'application offre des fonctionnalités complètes pour gérer les clients, les commandes, les paiements et les stocks de manière efficace."
                         project_skills={['JAVA', 'JavaFX', 'MySQL']}
                     />
                     <Project
                         project_img="src\assets\img_proj03.jpeg"
                         project_title="Plateforme Web de Recherche d'emploi"
                         project_year="2025"
-                        project_description="Il était question ici de développer une plateforme web de recherche d'emploi qui connecte les chercheurs d'emploi avec les employeurs. La plateforme devait offrir des fonctionnalités telles que la création de profils, la recherche d'offres d'emploi, la candidature spontanée en ligne et la gestion des candidatures. 
-                        Nous y avons aussi intégrer un agent IA pour aider les utilisateurs à analyser leurs CV et remplir automatiquement leurs données."
+                        project_description="Création d'une plateforme web innovante pour connecter chercheurs d'emploi et employeurs. La plateforme propose des fonctionnalités telles que la création de profils, la recherche d'offres, la candidature en ligne et la gestion des candidatures. Un agent IA y est intégré pour analyser les CV et remplir automatiquement les données des utilisateurs."
                         project_skills={['HTML', 'CSS', 'JavaScript', 'PHP', 'ReactJS', 'MySQL', 'AI']}
                     />
                 </section>
