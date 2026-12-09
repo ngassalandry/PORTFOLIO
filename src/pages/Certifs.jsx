@@ -14,7 +14,7 @@ const Certifs = () => {
       <div className='body-part'>
         <Header name='text-(--color-certifs)'/>
         <section id="certifs" className='container h-[calc(100vh-40px)]'>
-          
+          <h1 className="text-center my-10">Certifications</h1>
         </section>
         <Footer bgdot='bg-(--color-certifs)'/>
       </div>

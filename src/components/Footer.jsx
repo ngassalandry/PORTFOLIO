@@ -24,7 +24,7 @@ const Footer =({bgdot})=>{
             </p>
             <div className='flex items-center gap-3'>
                 <div className="flex items-center gap-1">
-                    <a href="https://github.com/ngassa-landry"><FaGithub /></a>
+                    <a href="https://github.com/ngassalandry"><FaGithub /></a>
                     <a href="https://www.linkedin.com/in/landry-ngassa/"><FaLinkedin /></a>
                     <a href="https://x.com/NGASSA_LANDRY"><FaXTwitter /></a>
                 </div>

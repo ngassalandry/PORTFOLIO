@@ -2,6 +2,7 @@ import { BiHomeSmile } from 'react-icons/bi';
 import { FaRegUser } from 'react-icons/fa';
 import { AiOutlineFundProjectionScreen } from 'react-icons/ai';
 import { NavLink } from 'react-router-dom';
+import { AiOutlineSafetyCertificate } from "react-icons/ai";
 
 const Navigation =()=>{
     return(
@@ -17,7 +18,7 @@ const Navigation =()=>{
                     <NavLink to="/projects"><AiOutlineFundProjectionScreen className='hover:text-(--color-projects) hover:blur-[0.5px]' /></NavLink>
                 </li>
                 <li>
-                    <NavLink to="/certifs"><AiOutlineFundProjectionScreen className='hover:text-(--color-certifs) hover:blur-[0.5px]' /></NavLink>
+                    <NavLink to="/certifs"><AiOutlineSafetyCertificate className='hover:text-(--color-certifs) hover:blur-[0.5px]' /></NavLink>
                 </li>
             </ul>
         </nav>
