@@ -1,7 +1,7 @@
 import Navigation from "../components/Navigation";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
-import Project from "../components/Project-Card";
+import Project from "../components/ProjectCard";
 
 const Projects = () => {
     return (
